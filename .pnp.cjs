@@ -2715,15 +2715,6 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["cssesc", [\
-      ["npm:3.0.0", {\
-        "packageLocation": "./.yarn/cache/cssesc-npm-3.0.0-15ec56f86f-0e161912c1.zip/node_modules/cssesc/",\
-        "packageDependencies": [\
-          ["cssesc", "npm:3.0.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
     ["csstype", [\
       ["npm:3.2.3", {\
         "packageLocation": "./.yarn/cache/csstype-npm-3.2.3-741053244e-ad41baf7e2.zip/node_modules/csstype/",\
@@ -3225,7 +3216,7 @@ const RAW_RUNTIME_STATE =
           ["eslint-plugin-vue", "virtual:188c8f844daa6079bc555afe37eaa3bf1c26c16b2ade55a0de66a44dfedfbb53902633bc8d04138eed2fc32105bfa3ed1c2495802f7936f09816ab4a8197e92c#npm:10.10.0"],\
           ["natural-compare", "npm:1.4.0"],\
           ["nth-check", "npm:2.1.1"],\
-          ["postcss-selector-parser", "npm:7.1.7"],\
+          ["postcss-selector-parser", "npm:7.2.1"],\
           ["semver", "npm:7.8.5"],\
           ["vue-eslint-parser", "virtual:188c8f844daa6079bc555afe37eaa3bf1c26c16b2ade55a0de66a44dfedfbb53902633bc8d04138eed2fc32105bfa3ed1c2495802f7936f09816ab4a8197e92c#npm:10.4.1"],\
           ["xml-name-validator", "npm:5.0.0"]\
@@ -5333,11 +5324,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["postcss-selector-parser", [\
-      ["npm:7.1.7", {\
-        "packageLocation": "./.yarn/cache/postcss-selector-parser-npm-7.1.7-3588268a74-9413749ad3.zip/node_modules/postcss-selector-parser/",\
+      ["npm:7.2.1", {\
+        "packageLocation": "./.yarn/cache/postcss-selector-parser-npm-7.2.1-46015fb2c9-65a2f9d4c9.zip/node_modules/postcss-selector-parser/",\
         "packageDependencies": [\
-          ["cssesc", "npm:3.0.0"],\
-          ["postcss-selector-parser", "npm:7.1.7"],\
+          ["postcss-selector-parser", "npm:7.2.1"],\
           ["util-deprecate", "npm:1.0.2"]\
         ],\
         "linkType": "HARD"\
